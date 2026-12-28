@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hams Al Madinah Chalet — Private Heated Pool Villa</title>
+  <meta name="description" content="Hams Al Madinah private pool chalet villa in Al-Madinah Al-Munawwarah. Direct commission-free booking via WhatsApp with instant savings vs Booking.com &amp; Agoda." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #0c1419;
+      --bg-2: #111c23;
+      --surface: #15232b;
+      --ink: #eef4f6;
+      --muted: #9eb1ba;
+      --aqua: #2cc0c9;
+      --aqua-hover: #46d1da;
+      --aqua-soft: rgba(44, 192, 201, 0.14);
+      --gold: #dfb06d;
+      --line: rgba(238, 244, 246, 0.12);
+      --display: "Fraunces", Georgia, serif;
+      --body: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      --radius: 16px;
+      --max: 1220px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html[dir="rtl"] {
+      --display: "IBM Plex Sans Arabic", sans-serif;
+      --body: "IBM Plex Sans Arabic", "DM Sans", sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--ink); }
+    body {
+      margin: 0; font-family: var(--body); font-size: 15px; line-height: 1.65;
+      background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font: inherit; color: inherit; }
+    button { background: none; border: none; padding: 0; cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--aqua); outline-offset: 3px; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+
+    /* Nav */
+    .nav {
+      position: fixed; top: 0; inset-inline: 0; z-index: 40;
+      background: rgba(12, 20, 25, 0.78); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 74px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-dot {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: var(--aqua-soft); border: 1px solid rgba(44,192,201,0.45);
+      display: grid; place-items: center; color: var(--aqua); font-family: var(--display); font-size: 19px;
+    }
+    .brand strong { display: block; font-family: var(--display); font-size: 20px; font-weight: 500; line-height: 1.08; }
+    .brand span { display: block; font-size: 11.5px; color: var(--aqua); }
+    .nav-links { display: flex; gap: 26px; font-size: 13.5px; color: var(--muted); }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .lang-btn {
+      padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); font-size: 13px; color: var(--ink);
+    }
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 11px 22px; border-radius: 999px;
+      background: var(--aqua); color: #061317; font-weight: 700; font-size: 13.5px;
+      transition: background 0.2s var(--ease), transform 0.2s var(--ease);
+    }
+    .btn-primary:hover { background: var(--aqua-hover); transform: translateY(-1px); }
+    .btn-ghost {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 11px 22px; border-radius: 999px;
+      border: 1px solid rgba(238,244,246,0.28); color: var(--ink); font-size: 13.5px; font-weight: 500;
+    }
+    .btn-ghost:hover { border-color: var(--ink); background: rgba(255,255,255,0.06); }
+
+    /* Hero */
+    .hero {
+      position: relative; min-height: 680px; display: grid; align-items: center;
+      padding-top: 74px; overflow: hidden;
+    }
+    .hero-bg { position: absolute; inset: 0; }
+    .hero-bg img { width: 100%; height: 100%; object-fit: cover; filter: brightness(0.76); }
+    .hero-scrim {
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(90deg, rgba(12,20,25,0.92) 0%, rgba(12,20,25,0.68) 52%, rgba(12,20,25,0.24) 100%),
+        linear-gradient(180deg, rgba(12,20,25,0.25) 0%, rgba(12,20,25,0) 65%, rgba(12,20,25,1) 100%);
+    }
+    html[dir="rtl"] .hero-scrim {
+      background:
+        linear-gradient(270deg, rgba(12,20,25,0.92) 0%, rgba(12,20,25,0.68) 52%, rgba(12,20,25,0.24) 100%),
+        linear-gradient(180deg, rgba(12,20,25,0.25) 0%, rgba(12,20,25,0) 65%, rgba(12,20,25,1) 100%);
+    }
+    .hero-content { position: relative; z-index: 2; max-width: 620px; padding: 72px 0; }
+    .hero-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--aqua-soft); border: 1px solid rgba(44,192,201,0.4);
+      color: var(--aqua); font-size: 12.5px; font-weight: 500; margin-bottom: 20px;
+    }
+    .hero h1 {
+      margin: 0 0 18px; font-family: var(--display); font-weight: 500;
+      font-size: clamp(40px, 5.5vw, 68px); line-height: 1.07;
+    }
+    html[dir="rtl"] .hero h1 { line-height: 1.2; }
+    .hero p { margin: 0 0 30px; color: #d0dde2; font-size: 16px; max-width: 520px; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 36px; }
+    .hero-meta {
+      display: flex; flex-wrap: wrap; gap: 28px;
+      padding-top: 22px; border-top: 1px solid rgba(238,244,246,0.16);
+    }
+    .hero-meta strong { display: block; font-size: 20px; color: var(--gold); }
+    .hero-meta span { font-size: 12.5px; color: var(--muted); }
+
+    /* Sections */
+    .section { padding: 84px 0; }
+    .section-alt { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .section-head { margin-bottom: 38px; max-width: 640px; }
+    .section-head h2 { margin: 0 0 8px; font-family: var(--display); font-size: clamp(30px, 3.8vw, 44px); font-weight: 500; line-height: 1.15; }
+    .section-head p { margin: 0; color: var(--muted); }
+
+    /* Commission Savings Compare Banner */
+    .compare-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .compare-card {
+      background: var(--surface); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 26px;
+    }
+    .compare-card.highlight {
+      border-color: var(--aqua);
+      background: linear-gradient(160deg, rgba(44,192,201,0.14), var(--surface));
+    }
+    .compare-card span.lbl { font-size: 12.5px; color: var(--muted); display: block; margin-bottom: 8px; }
+    .compare-card strong { font-family: var(--display); font-size: 34px; display: block; margin-bottom: 6px; }
+    .compare-card.highlight strong { color: var(--aqua); }
+    .compare-card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+
+    /* Suite Showcase */
+    .suite-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
+    .suite-photo { border-radius: 20px; overflow: hidden; border: 1px solid var(--line); aspect-ratio: 4 / 3; }
+    .suite-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .spec-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 24px; }
+    .spec-box {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px;
+    }
+    .spec-box strong { display: block; font-size: 15px; color: var(--ink); margin-bottom: 2px; }
+    .spec-box span { font-size: 12.5px; color: var(--muted); }
+
+    /* Direct Reservation Card */
+    .reserve-wrap { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 36px; align-items: start; }
+    .reserve-card {
+      background: var(--surface); border: 1px solid rgba(44,192,201,0.35);
+      border-radius: 22px; padding: 32px;
+    }
+    .reserve-card h3 { margin: 0 0 6px; font-family: var(--display); font-size: 28px; font-weight: 500; }
+    .reserve-card > p { margin: 0 0 22px; color: var(--muted); font-size: 14px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 16px; }
+    .field label { display: block; font-size: 12.5px; color: var(--muted); margin-bottom: 6px; }
+    .field input, .field select {
+      width: 100%; padding: 11px 14px; border-radius: 10px;
+      border: 1px solid var(--line); background: var(--bg); color: var(--ink); font-size: 14px;
+    }
+    .summary-box {
+      background: var(--bg); border: 1px solid var(--line); border-radius: 14px;
+      padding: 18px 20px; margin: 18px 0;
+    }
+    .sum-line { display: flex; justify-content: space-between; font-size: 13.5px; color: var(--muted); margin-bottom: 6px; }
+    .sum-save { display: flex; justify-content: space-between; font-size: 13.5px; color: var(--aqua); font-weight: 600; margin-bottom: 10px; }
+    .sum-final { display: flex; justify-content: space-between; align-items: baseline; padding-top: 10px; border-top: 1px solid var(--line); }
+    .sum-final strong { font-family: var(--display); font-size: 28px; color: var(--gold); }
+
+    .rules-card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 30px; }
+    .rules-card h3 { margin: 0 0 18px; font-family: var(--display); font-size: 24px; font-weight: 500; }
+    .rule-item { display: flex; justify-content: space-between; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .rule-item:last-child { border-bottom: none; }
+    .rule-item span { color: var(--muted); }
+
+    .footer { border-top: 1px solid var(--line); padding: 44px 0; color: var(--muted); font-size: 13.5px; }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; align-items: center; }
+
+    @media (max-width: 960px) {
+      .nav-links { display: none; }
+      .compare-grid, .suite-grid, .reserve-wrap { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      .container { width: calc(100% - 28px); }
+      .form-row, .spec-list { grid-template-columns: 1fr; }
+      .hero { min-height: 580px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot">H</span>
+        <div>
+          <strong data-i18n="brandName">Hams Al Madinah</strong>
+          <span data-i18n="brandSub">Private Pool Villa</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#savings" data-i18n="navSave">Direct Rate</a>
+        <a href="#suite" data-i18n="navSuite">The Villa</a>
+        <a href="#reserve" data-i18n="navReserve">Book Direct</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-btn" id="langBtn" type="button">عربي</button>
+        <a href="#reserve" class="btn-primary" data-i18n="bookBtn">Reserve</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="assets/pool-twilight.jpg" alt="Hams Al Madinah private illuminated swimming pool villa at twilight" />
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-pill" data-i18n="heroPill">Al-Madinah · Private Pool &amp; Pergola</div>
+          <h1 data-i18n="heroTitle">Your private twilight pool retreat in Madinah.</h1>
+          <p data-i18n="heroCopy">Unwind in a secluded boutique villa with a glowing turquoise pool, glass-fronted master suite, and outdoor lounge — book directly with the owner and skip OTA fees.</p>
+          <div class="hero-ctas">
+            <a href="#reserve" class="btn-primary" data-i18n="heroCta1">Book direct &amp; save</a>
+            <a href="https://wa.me/966505306587" target="_blank" rel="noopener noreferrer" class="btn-ghost" data-i18n="heroCta2">WhatsApp owner</a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>20 min</strong><span data-i18n="m1">From Madinah Airport</span></div>
+            <div><strong>100%</strong><span data-i18n="m2">Secluded private pool</span></div>
+            <div><strong>Save 15%</strong><span data-i18n="m3">Direct vs Booking.com</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="savings">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="savTitle">Why guests book direct</h2>
+          <p data-i18n="savSub">Same luxury villa, zero third-party commission markup, plus flexible check-in coordination directly with management.</p>
+        </div>
+        <div class="compare-grid">
+          <div class="compare-card">
+            <span class="lbl" data-i18n="c1l">Typical Booking.com / Agoda Rate</span>
+            <strong style="text-decoration:line-through;color:var(--muted)">820 SAR</strong>
+            <p data-i18n="c1d">Includes 15–20% platform commission added onto the nightly stay.</p>
+          </div>
+          <div class="compare-card highlight">
+            <span class="lbl" data-i18n="c2l">Hams Al Madinah Direct Rate</span>
+            <strong>680 SAR</strong>
+            <p data-i18n="c2d">Direct WhatsApp confirmation with priority early check-in when available.</p>
+          </div>
+          <div class="compare-card">
+            <span class="lbl" data-i18n="c3l">Your Savings per Weekend (2 nights)</span>
+            <strong style="color:var(--gold)">280 SAR</strong>
+            <p data-i18n="c3d">More value for your family stay with direct owner support 24/7.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="suite">
+      <div class="container suite-grid">
+        <div class="suite-photo">
+          <img src="assets/master-suite.jpg" alt="Master bedroom suite overlooking private pool terrace at dusk" />
+        </div>
+        <div>
+          <h2 style="margin:0 0 12px;font-family:var(--display);font-size:clamp(30px,3.6vw,42px);font-weight:500" data-i18n="sTitle">Designed for quiet evenings.</h2>
+          <p style="margin:0;color:var(--muted)" data-i18n="sCopy">Floor-to-ceiling sliding glass opens your master suite straight onto the lit pool terrace. Ideal for couples, small families, and post-Umrah rest.</p>
+          <div class="spec-list">
+            <div class="spec-box"><strong data-i18n="sp1t">Master King Suite</strong><span data-i18n="sp1d">Pool-view glass terrace</span></div>
+            <div class="spec-box"><strong data-i18n="sp2t">Lit Private Pool</strong><span data-i18n="sp2d">Full privacy evening lighting</span></div>
+            <div class="spec-box"><strong data-i18n="sp3t">Equipped Kitchen</strong><span data-i18n="sp3d">Espresso, kettle &amp; cookware</span></div>
+            <div class="spec-box"><strong data-i18n="sp4t">Smart Self Check-In</strong><span data-i18n="sp4d">Private gate &amp; parking</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="reserve">
+      <div class="container reserve-wrap">
+        <div class="reserve-card">
+          <h3 data-i18n="rTitle">Direct booking request</h3>
+          <p data-i18n="rSub">Select your dates to calculate the direct price and message Hams Al Madinah instantly on WhatsApp.</p>
+          <div class="form-row">
+            <div class="field">
+              <label for="dateIn" data-i18n="lIn">Check-in date</label>
+              <input type="date" id="dateIn" />
+            </div>
+            <div class="field">
+              <label for="nightsSel" data-i18n="lNights">Nights</label>
+              <select id="nightsSel">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="rateSel" data-i18n="lTier">Stay period</label>
+              <select id="rateSel">
+                <option value="680" data-i18n="tWeek">Weekday (680 SAR/night)</option>
+                <option value="890" data-i18n="tEnd">Weekend (890 SAR/night)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="guestsSel" data-i18n="lGuests">Guests</label>
+              <select id="guestsSel">
+                <option value="2">2</option>
+                <option value="4" selected>4</option>
+                <option value="6">6</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="summary-box">
+            <div class="sum-line"><span id="otaLbl">Estimated OTA price</span><span id="otaPrice" style="text-decoration:line-through">1,640 SAR</span></div>
+            <div class="sum-save"><span data-i18n="saveLbl">Direct booking savings</span><span id="saveAmt">-280 SAR</span></div>
+            <div class="sum-final"><span data-i18n="finalLbl">Your direct total</span><strong id="directTotal">1,360 SAR</strong></div>
+          </div>
+
+          <a href="https://wa.me/966505306587" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:100%;padding:14px;" id="waReserveBtn" data-i18n="waBtn">Send booking request on WhatsApp</a>
+        </div>
+
+        <div class="rules-card">
+          <h3 data-i18n="infoTitle">House details</h3>
+          <div class="rule-item"><span data-i18n="i1l">Check-in</span><strong data-i18n="i1v">3:00 PM</strong></div>
+          <div class="rule-item"><span data-i18n="i2l">Check-out</span><strong data-i18n="i2v">12:00 PM</strong></div>
+          <div class="rule-item"><span data-i18n="i3l">District</span><strong data-i18n="i3v">Al Rawabi / Al Mudhaynib</strong></div>
+          <div class="rule-item"><span data-i18n="i4l">Airport distance</span><strong>~20 km</strong></div>
+          <div class="rule-item"><span data-i18n="i5l">Payment</span><strong data-i18n="i5v">Bank transfer / Cash</strong></div>
+          <div class="rule-item"><span data-i18n="i6l">Direct WhatsApp</span><strong>+966 50 530 6587</strong></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong style="color:var(--ink)" data-i18n="brandName">Hams Al Madinah</strong> · <span data-i18n="brandSub">Private Pool Villa</span></div>
+      <div><a href="https://wa.me/966505306587" target="_blank" rel="noopener noreferrer" style="color:var(--aqua)">+966 50 530 6587</a></div>
+    </div>
+  </footer>
+
+  <script>
+    const WA = "966505306587";
+    const dict = {
+      en: {
+        brandName: "Hams Al Madinah", brandSub: "Private Pool Villa",
+        navSave: "Direct Rate", navSuite: "The Villa", navReserve: "Book Direct", bookBtn: "Reserve",
+        heroPill: "Al-Madinah · Private Pool & Pergola",
+        heroTitle: "Your private twilight pool retreat in Madinah.",
+        heroCopy: "Unwind in a secluded boutique villa with a glowing turquoise pool, glass-fronted master suite, and outdoor lounge — book directly with the owner and skip OTA fees.",
+        heroCta1: "Book direct & save", heroCta2: "WhatsApp owner",
+        m1: "From Madinah Airport", m2: "Secluded private pool", m3: "Direct vs Booking.com",
+        savTitle: "Why guests book direct", savSub: "Same luxury villa, zero third-party commission markup, plus flexible check-in coordination directly with management.",
+        c1l: "Typical Booking.com / Agoda Rate", c1d: "Includes 15–20% platform commission added onto the nightly stay.",
+        c2l: "Hams Al Madinah Direct Rate", c2d: "Direct WhatsApp confirmation with priority early check-in when available.",
+        c3l: "Your Savings per Weekend (2 nights)", c3d: "More value for your family stay with direct owner support 24/7.",
+        sTitle: "Designed for quiet evenings.", sCopy: "Floor-to-ceiling sliding glass opens your master suite straight onto the lit pool terrace. Ideal for couples, small families, and post-Umrah rest.",
+        sp1t: "Master King Suite", sp1d: "Pool-view glass terrace", sp2t: "Lit Private Pool", sp2d: "Full privacy evening lighting",
+        sp3t: "Equipped Kitchen", sp3d: "Espresso, kettle & cookware", sp4t: "Smart Self Check-In", sp4d: "Private gate & parking",
+        rTitle: "Direct booking request", rSub: "Select your dates to calculate the direct price and message Hams Al Madinah instantly on WhatsApp.",
+        lIn: "Check-in date", lNights: "Nights", lTier: "Stay period", lGuests: "Guests",
+        tWeek: "Weekday (680 SAR/night)", tEnd: "Weekend (890 SAR/night)",
+        otaLbl: "Estimated OTA price", saveLbl: "Direct booking savings", finalLbl: "Your direct total",
+        waBtn: "Send booking request on WhatsApp",
+        infoTitle: "House details", i1l: "Check-in", i1v: "3:00 PM", i2l: "Check-out", i2v: "12:00 PM",
+        i3l: "District", i3v: "Al Rawabi / Al Mudhaynib", i4l: "Airport distance", i5l: "Payment", i5v: "Bank transfer / Cash",
+        i6l: "Direct WhatsApp", cur: "SAR", switchLbl: "عربي"
+      },
+      ar: {
+        brandName: "همس المدينة", brandSub: "فيلا وشاليه بمسبح خاص",
+        navSave: "السعر المباشر", navSuite: "الفيلا", navReserve: "احجز مباشرة", bookBtn: "احجز",
+        heroPill: "المدينة المنورة · مسبح خاص وبرجولا",
+        heroTitle: "ملاذك الخاص بمسبح مضاء في المدينة المنورة.",
+        heroCopy: "استرخِ في شاليه خاص يضم مسبحاً مضاءً، جناح نوم بواجهة زجاجية، وجلسة خارجية هادئة — احجز مباشرة من المالك ووفّر عمولات مواقع الحجز.",
+        heroCta1: "احجز مباشرة ووفّر", heroCta2: "واتساب المالك",
+        m1: "من مطار المدينة", m2: "مسبح خاص بالكامل", m3: "أقل من بوكينج بـ ١٥٪",
+        savTitle: "لماذا يحجز الضيوف مباشرة؟", savSub: "نفس الشاليه الفاخر بدون عمولات وسطاء، مع مرونة وتواصل مباشر مع الإدارة.",
+        c1l: "السعر المعتاد في بوكينج وأجودا", c1d: "يشمل ١٥–٢٠٪ عمولة منصات مضافة على سعر الليلة.",
+        c2l: "سعر همس المدينة المباشر", c2d: "تأكيد فوري عبر واتساب وأولوية الدخول المبكر عند التوفر.",
+        c3l: "توفيرك في عطلة نهاية الأسبوع (ليلتان)", c3d: "قيمة أفضل لإقامتك العائلية مع دعم مباشر على مدار الساعة.",
+        sTitle: "مصمم لأمسيات هادئة ومريحة.", sCopy: "واجهة زجاجية كاملة تفتح جناح النوم الرئيسي مباشرة على تراس المسبح المضاء. مثالي للأزواج والعائلات الصغيرة.",
+        sp1t: "جناح نوم رئيسي", sp1d: "إطلالة مباشرة على المسبح", sp2t: "مسبح خاص مضاء", sp2d: "خصوصية تامة وإضاءة مسائية",
+        sp3t: "مطبخ مجهز", sp3d: "ماكينة قهوة وغلاية وأدوات", sp4t: "دخول ذاتي ذكي", sp4d: "بوابة وموقف خاص",
+        rTitle: "طلب حجز مباشر", rSub: "اختر التواريخ لحساب السعر المباشر ومراسلة همس المدينة فوراً عبر واتساب.",
+        lIn: "تاريخ الوصول", lNights: "عدد الليالي", lTier: "فئة الإقامة", lGuests: "عدد الضيوف",
+        tWeek: "وسط الأسبوع (٦٨٠ ر.س/ليلة)", tEnd: "نهاية الأسبوع (٨٩٠ ر.س/ليلة)",
+        otaLbl: "السعر التقديري في التطبيقات", saveLbl: "توفير الحجز المباشر", finalLbl: "الإجمالي المباشر",
+        waBtn: "إرسال طلب الحجز عبر واتساب",
+        infoTitle: "تفاصيل الإقامة", i1l: "تسجيل الدخول", i1v: "٣:٠٠ مساءً", i2l: "تسجيل الخروج", i2v: "١٢:٠٠ ظهراً",
+        i3l: "الحي", i3v: "الروابي / المذينب", i4l: "المسافة للمطار", i5l: "الدفع", i5v: "تحويل بنكي / نقداً",
+        i6l: "واتساب مباشر", cur: "ر.س", switchLbl: "EN"
+      }
+    };
+
+    let lang = "en";
+    const $ = id => document.getElementById(id);
+    const t = k => dict[lang][k];
+
+    function calc() {
+      const nights = Number($("nightsSel").value);
+      const rate = Number($("rateSel").value);
+      const guests = $("guestsSel").value;
+      const date = $("dateIn").value || "Flexible";
+      const direct = nights * rate;
+      const ota = Math.round((direct * 1.2) / 10) * 10;
+      const save = ota - direct;
+      $("otaPrice").textContent = `${ota.toLocaleString()} ${t("cur")}`;
+      $("saveAmt").textContent = `-${save.toLocaleString()} ${t("cur")}`;
+      $("directTotal").textContent = `${direct.toLocaleString()} ${t("cur")}`;
+      const msg = lang === "ar"
+        ? `السلام عليكم، أود الحجز المباشر في شاليه همس المدينة:\n• تاريخ الوصول: ${date}\n• الليالي: ${nights}\n• الضيوف: ${guests}\n• الإجمالي المباشر: ${direct} ر.س`
+        : `Salam! I would like to book Hams Al Madinah Chalet directly:\n• Check-in: ${date}\n• Nights: ${nights}\n• Guests: ${guests}\n• Direct Total: ${direct} SAR`;
+      $("waReserveBtn").href = `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+    }
+
+    function applyLang() {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const k = el.getAttribute("data-i18n");
+        if (dict[lang][k]) el.textContent = dict[lang][k];
+      });
+      $("langBtn").textContent = t("switchLbl");
+      calc();
+    }
+
+    $("langBtn").addEventListener("click", () => { lang = lang === "en" ? "ar" : "en"; applyLang(); });
+    ["dateIn", "nightsSel", "rateSel", "guestsSel"].forEach(id => $(id).addEventListener("change", calc));
+
+    const d = new Date(); d.setDate(d.getDate() + 1);
+    $("dateIn").value = d.toISOString().split("T")[0];
+    applyLang();
+  </script>
+</body>
+</html>
